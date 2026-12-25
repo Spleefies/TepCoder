@@ -1,0 +1,22 @@
+[project]
+name = "tepcoder"
+version = "0.1.0"
+description = "Test your code with random testcases"
+readme = "README.md"
+authors = [
+    { name = "Spleefies" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "typer>=0.29.5",
+]
+
+[project.scripts]
+tepcoder = "tepcoder.main:app"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "tepcoder"
