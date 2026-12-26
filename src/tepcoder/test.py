@@ -29,7 +29,6 @@ def generate_input() -> str:
     return inpt.stdout
 
 def run(name: str, inpt: str) -> str:
-    inpt = generate_input()
     result = subprocess.run(
         name+".exe",
         input = inpt,
@@ -42,7 +41,7 @@ def run(name: str, inpt: str) -> str:
 
 def test(problem_name: str, number: int) -> None:
     os.chdir(problem_name)
-    
+
     with rich.progress.Progress(
         rich.progress.SpinnerColumn(),
         rich.progress.TextColumn("[progress.description]{task.description}"),
